@@ -46,6 +46,6 @@
   </g>
 
   <!-- tagline -->
-  <text x="64" y="586" font-size="22" font-weight="600" fill="#1a1714">Visual yang <tspan fill="#E8552B">kuat</tspan>. Kode yang <tspan fill="#E8552B">ringan</tspan>. Flow yang <tspan fill="#E8552B">jelas</tspan>.</text>
+  <text x="64" y="586" font-size="22" font-weight="600" fill="#1a1714">Strong visual. <tspan fill="#E8552B">Light code.</tspan> Clear flow.</text>
   <text x="1136" y="586" text-anchor="end" font-family="'JetBrains Mono','Courier New',monospace" font-size="14" letter-spacing="1.5" fill="#6b6358">gubik.studio</text>
 </svg>

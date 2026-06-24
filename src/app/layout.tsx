@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://gubik.studio"),
   title: "GUBIK® — Lightweight Product Interfaces",
   description:
-    "Product & UI Design Studio for SaaS, Apps, and Interactive Stories. Visual yang kuat. Kode yang ringan. Flow yang jelas.",
+    "Product & UI Design Studio for SaaS, apps, and interactive stories. Strong visual, light code, clear flow.",
   keywords: [
     "GUBIK",
     "Product Design",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "GUBIK® — Lightweight Product Interfaces",
     description:
-      "Product & UI Design Studio for SaaS, Apps, and Interactive Stories. Visual yang kuat. Kode yang ringan. Flow yang jelas.",
+      "Product & UI Design Studio for SaaS, apps, and interactive stories. Strong visual, light code, clear flow.",
     siteName: "GUBIK®",
     type: "website",
     images: ["/og.png"],
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GUBIK® — Lightweight Product Interfaces",
     description:
-      "Product & UI Design Studio for SaaS, Apps, and Interactive Stories.",
+      "Product & UI Design Studio for SaaS, apps, and interactive stories.",
     images: ["/og.png"],
   },
 };

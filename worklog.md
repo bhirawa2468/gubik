@@ -23,3 +23,31 @@ Stage Summary:
 - Lint: 0 errors, 0 warnings. Dev server: healthy on :3000.
 - Key artifacts: src/components/site/* (header, footer, hero, gap, answer, pillars, services, work, process, contact, reveal, marquee, ascii, section, theme-provider), src/app/page.tsx, src/app/layout.tsx, src/app/globals.css, src/app/api/contact/route.ts, scripts/og.svg, public/og.png.
 - Design decisions: warm paper (#F5F2EB) + ink + burnt-amber (#E8552B) accent; Space Grotesk/Inter/JetBrains Mono/Instrument Serif; ASCII motifs + blueprint grid + paper grain; Indonesian tagline as a character signature.
+
+---
+Task ID: 2
+Agent: main (Z.ai Code)
+Task: Convert all copies to English, make section bridging soft-selling, and restructure the page arrangement to follow the Komandin reference (hero → work list → studio/about → approach → expertise → recognition/convictions → publications/notes → contact).
+
+Work Log:
+- Read the uploaded Komandin HTML and extracted its section skeleton: header nav, hero (name/role/tagline/stat/paragraph), principle line, projects text-list, about (year range + roles), expertise tags, recognition (awards), publications (year+title+source), soft contact, footer.
+- Restructured page.tsx to the new 8-section flow: Hero → Selected Work → Studio → Approach → Expertise → Convictions → Field Notes → Contact.
+- Rewrote hero-section.tsx: English copies, Komandin-style stat block ("founded / 2025 / Jakarta · ID"), soft single CTA ("See selected work ↓" instead of hard "Start a project"), added a centered principle strip ("Strong visual. Light code. Clear flow.").
+- Rewrote work-section.tsx as a clean text catalogue (numbered name + one-line description + type), replacing the heavy image/ASCII cards — mirrors Komandin's project list.
+- Created studio-section.tsx: "2025—" anchor + "what we run" roles list (in-house vs partnered) + softened narrative of the gap (no manifesto bullets), ending with a "What we hold" pull-quote.
+- Created approach-section.tsx: merged the 3 pillars + 5 process steps into one flowing section with a soft intro ("Three quiet principles, five honest steps").
+- Created expertise-section.tsx: deliverables grouped into 4 tagged clusters (Product Design / Front-end / With partners / Always on) — Komandin's expertise-tag style.
+- Created convictions-section.tsx: replaces the "awards" slot with 4 honest convictions (Character over decoration, Light over heavy, Flow over features, Honesty over hype) — explicitly framed as "not awards, we're too new for those".
+- Created notes-section.tsx: replaces "publications" with 4 short field notes (year + title + source) — Komandin's publication-list format.
+- Rewrote contact-section.tsx: soft framing ("Need an interface, have a question, or just want to say hi — reach out at."), "Send a note" CTA, "Just saying hi" option, honest reply promise.
+- Updated site-header nav (Work/Studio/Approach/Notes/Contact) + "Say hello" button; updated site-footer copies to English.
+- Updated layout.tsx metadata descriptions to English; regenerated OG image (scripts/og.svg → public/og.png) with English tagline.
+- Deleted 5 obsolete section files (gap, answer, pillars, services, process).
+- Fixed one Indonesian remnant in approach ASCII art ("lihat → beli" → "see → buy").
+- Verified with Agent Browser + VLM: all copies English (programmatic check passed), no console/runtime errors on full-page scroll, no horizontal overflow (desktop + mobile), hero renders fully on 390px, contact form submits with toast + button state change, API validation intact (200 valid / 422 invalid).
+
+Stage Summary:
+- Result: GUBIK landing page fully restructured to the Komandin arrangement, 100% English, soft-selling bridges throughout (no hard "Start a project" CTAs in the body; only quiet "See selected work", "Say hello", "Send a note").
+- Lint: 0 errors, 0 warnings. Dev server healthy on :3000.
+- Key copy shifts (ID→EN): tagline "Visual yang kuat..." → "Strong visual. Light code. Clear flow."; "Start a project" → "Say hello" / "Send a note"; "Lima langkah" → "Three quiet principles, five honest steps"; manifesto bullets → softened narrative.
+- New files: studio-section, approach-section, expertise-section, convictions-section, notes-section. Removed: gap, answer, pillars, services, process.

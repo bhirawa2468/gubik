@@ -14,10 +14,11 @@ import {
 } from "@/components/ui/sheet";
 
 const NAV = [
-  { label: "Approach", href: "#approach", index: "01" },
-  { label: "Services", href: "#services", index: "02" },
-  { label: "Work", href: "#work", index: "03" },
-  { label: "Process", href: "#process", index: "04" },
+  { label: "Work", href: "#work", index: "01" },
+  { label: "Studio", href: "#studio", index: "02" },
+  { label: "Approach", href: "#approach", index: "03" },
+  { label: "Notes", href: "#notes", index: "06" },
+  { label: "Contact", href: "#contact", index: "07" },
 ];
 
 function useScrolled(threshold = 24) {
@@ -101,7 +102,7 @@ export function SiteHeader() {
             href="#contact"
             className="group hidden items-center gap-1.5 rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-brand hover:text-brand-foreground sm:inline-flex"
           >
-            Start a project
+            Say hello
             <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
 
@@ -156,14 +157,14 @@ export function SiteHeader() {
                       href="#contact"
                       className="flex items-center justify-between rounded-full bg-foreground px-5 py-3.5 text-background"
                     >
-                      <span className="font-medium">Start a project</span>
+                      <span className="font-medium">Say hello</span>
                       <ArrowUpRight className="size-4" />
                     </Link>
                   </SheetClose>
                   <p className="mt-4 font-mono text-[11px] leading-relaxed text-muted-foreground">
-                    Visual yang kuat.
+                    Strong visual.
                     <br />
-                    Kode yang ringan. Flow yang jelas.
+                    Light code. Clear flow.
                   </p>
                 </div>
               </div>

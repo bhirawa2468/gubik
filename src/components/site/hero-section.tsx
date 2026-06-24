@@ -3,9 +3,8 @@
 import * as React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, ArrowDown } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import { Marquee } from "@/components/site/marquee";
-import { Ascii } from "@/components/site/ascii";
 
 const STATUS_ITEMS = [
   "GUBIK®",
@@ -40,7 +39,7 @@ export function HeroSection() {
 
       {/* Status bar */}
       <div className="border-b border-border">
-        <div className="mx-auto flex max-w-7xl items-center gap-4 overflow-x-auto px-5 py-2.5 sm:px-8">
+        <div className="mx-auto flex max-w-7xl items-center gap-4 overflow-x-auto px-5 py-2.5 sm:px-8 scrollbar-thin">
           <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
             <span className="relative flex size-1.5">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-75" />
@@ -62,7 +61,8 @@ export function HeroSection() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 pb-10 pt-28 sm:px-8 sm:pt-36 lg:pb-16 lg:pt-44">
+      <div className="mx-auto max-w-7xl px-5 pb-12 pt-24 sm:px-8 sm:pt-32 lg:pb-20 lg:pt-40">
+        {/* Eyebrow */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -71,87 +71,56 @@ export function HeroSection() {
         >
           <span className="text-brand">[00]</span>
           <span className="h-px w-8 bg-border" />
-          <span>Introducing</span>
+          <span>Product &amp; UI Design Studio</span>
         </motion.div>
 
         {/* Headline */}
-        <div className="mt-7 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-6">
-          <h1 className="col-span-1 lg:col-span-8">
-            <span className="block overflow-hidden">
-              <motion.span
-                className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
-                initial={{ y: "110%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.7, ease, delay: 0.05 }}
-              >
-                Lightweight
-              </motion.span>
-            </span>
-            <span className="block overflow-hidden">
-              <motion.span
-                className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
-                initial={{ y: "110%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.7, ease, delay: 0.13 }}
-              >
-                Product
-              </motion.span>
-            </span>
-            <span className="block overflow-hidden">
-              <motion.span
-                className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
-                initial={{ y: "110%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.7, ease, delay: 0.21 }}
-              >
-                <span className="font-serif-it font-normal text-brand">
-                  Interfaces
-                </span>
-                <span className="text-brand">.</span>
-              </motion.span>
-            </span>
-          </h1>
+        <h1 className="mt-7">
+          <span className="block overflow-hidden">
+            <motion.span
+              className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
+              initial={{ y: "110%" }}
+              animate={{ y: 0 }}
+              transition={{ duration: 0.7, ease, delay: 0.05 }}
+            >
+              Lightweight
+            </motion.span>
+          </span>
+          <span className="block overflow-hidden">
+            <motion.span
+              className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
+              initial={{ y: "110%" }}
+              animate={{ y: 0 }}
+              transition={{ duration: 0.7, ease, delay: 0.13 }}
+            >
+              Product
+            </motion.span>
+          </span>
+          <span className="block overflow-hidden">
+            <motion.span
+              className="block font-display text-[clamp(2.5rem,11vw,4.5rem)] font-bold leading-[0.92] tracking-[-0.03em] sm:text-7xl md:text-8xl lg:text-[7.5rem]"
+              initial={{ y: "110%" }}
+              animate={{ y: 0 }}
+              transition={{ duration: 0.7, ease, delay: 0.21 }}
+            >
+              <span className="font-serif-it font-normal text-brand">
+                Interfaces
+              </span>
+              <span className="text-brand">.</span>
+            </motion.span>
+          </span>
+        </h1>
 
-          {/* ASCII spec card */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease, delay: 0.32 }}
-            className="col-span-1 flex items-start lg:col-span-4 lg:justify-end"
-          >
-            <div className="w-full max-w-sm rounded-xl border border-border bg-card/60 p-5 backdrop-blur-sm">
-              <Ascii label="studio.spec" className="text-[11px]">
-{`┌─ gubik ─────────────────┐
-│  product + ui design    │
-│  lightweight tech       │
-│  clear flow             │
-│                         │
-│  est. 2025   [ID]       │
-│  status    : open       │
-│  stack     : vector+    │
-│              ascii+code │
-└─────────────────────────┘`}
-              </Ascii>
-              <p className="mt-4 font-mono text-[11px] leading-relaxed text-muted-foreground">
-                {"> "}a studio for founders who want interface that&apos;s
-                expressive <span className="text-foreground">and</span> shippable.
-              </p>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Sub + tagline */}
-        <div className="mt-12 grid grid-cols-1 gap-8 border-t border-border pt-8 lg:grid-cols-12">
+        {/* Tagline + stat row */}
+        <div className="mt-12 grid grid-cols-1 gap-10 border-t border-border pt-8 lg:grid-cols-12">
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease, delay: 0.4 }}
             className="col-span-1 max-w-xl text-pretty text-lg leading-snug text-foreground sm:text-xl lg:col-span-7"
           >
-            Product &amp; UI Design Studio for{" "}
-            <span className="text-brand">SaaS</span>,{" "}
-            <span className="text-brand">Apps</span>, and{" "}
-            <span className="text-brand">Interactive Stories</span>.
+            For SaaS, apps, and interactive stories — interfaces that carry
+            character without carrying weight.
           </motion.p>
 
           <motion.div
@@ -160,51 +129,44 @@ export function HeroSection() {
             transition={{ duration: 0.6, ease, delay: 0.48 }}
             className="col-span-1 lg:col-span-5"
           >
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              tagline
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+              founded
             </p>
-            <p className="mt-2 font-display text-xl font-medium leading-snug sm:text-2xl">
-              Visual yang <span className="text-brand">kuat</span>. Kode yang{" "}
-              <span className="text-brand">ringan</span>. Flow yang{" "}
-              <span className="text-brand">jelas</span>.
+            <p className="mt-1 font-display text-5xl font-bold tracking-tight sm:text-6xl">
+              2025
+            </p>
+            <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
+              Jakarta · ID
             </p>
           </motion.div>
         </div>
 
-        {/* CTAs */}
-        <motion.div
+        {/* Supporting paragraph */}
+        <motion.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease, delay: 0.56 }}
+          className="mt-10 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg"
+        >
+          We design interfaces that are expressive where it matters and quiet
+          where they should be — built light enough to load fast, clear enough
+          to feel obvious, and shaped with enough character to be remembered.
+        </motion.p>
+
+        {/* Soft CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, ease, delay: 0.64 }}
           className="mt-10 flex flex-wrap items-center gap-3"
         >
           <Link
-            href="#contact"
-            className="group inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3.5 text-sm font-medium text-background transition-colors hover:bg-brand hover:text-brand-foreground"
-          >
-            Start a project
-            <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </Link>
-          <Link
-            href="#approach"
+            href="#work"
             className="group inline-flex items-center gap-2 rounded-full border border-border px-6 py-3.5 text-sm font-medium text-foreground transition-colors hover:border-brand hover:text-brand"
           >
-            See our approach
-            <span className="font-mono text-xs text-muted-foreground transition-colors group-hover:text-brand">
-              ↓
-            </span>
+            See selected work
+            <ArrowDown className="size-4 transition-transform group-hover:translate-y-0.5" />
           </Link>
-        </motion.div>
-
-        {/* Scroll cue */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.8 }}
-          className="mt-14 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground"
-        >
-          <ArrowDown className="size-3.5 animate-bounce text-brand" />
-          scroll to explore
         </motion.div>
       </div>
 
@@ -220,6 +182,20 @@ export function HeroSection() {
             </div>
           ))}
         </Marquee>
+      </div>
+
+      {/* Principle strip */}
+      <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14">
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease }}
+          className="text-center font-display text-2xl font-medium leading-snug tracking-tight text-balance sm:text-3xl md:text-4xl"
+        >
+          Strong visual. <span className="text-brand">Light code.</span> Clear
+          flow.
+        </motion.p>
       </div>
     </section>
   );

@@ -7,16 +7,16 @@ const COLS = [
   {
     title: "studio",
     links: [
-      { label: "Approach", href: "#approach" },
-      { label: "Services", href: "#services" },
       { label: "Work", href: "#work" },
-      { label: "Process", href: "#process" },
+      { label: "Studio", href: "#studio" },
+      { label: "Approach", href: "#approach" },
+      { label: "Notes", href: "#notes" },
     ],
   },
   {
     title: "connect",
     links: [
-      { label: "Start a project", href: "#contact" },
+      { label: "Say hello", href: "#contact" },
       { label: "hello@gubik.studio", href: "mailto:hello@gubik.studio" },
       { label: "Instagram", href: "#" },
       { label: "Dribbble", href: "#" },
@@ -31,9 +31,9 @@ export function SiteFooter() {
       <div className="border-b border-border py-4">
         <Marquee duration={32} reverse>
           {[
-            "Visual yang kuat",
-            "Kode yang ringan",
-            "Flow yang jelas",
+            "Strong visual",
+            "Light code",
+            "Clear flow",
             "Lightweight product interfaces",
             "Character-driven",
           ].map((t) => (
@@ -59,13 +59,12 @@ export function SiteFooter() {
               <span className="font-mono text-xs text-brand">®</span>
             </Link>
             <p className="mt-4 max-w-xs text-pretty text-sm leading-relaxed text-muted-foreground">
-              Product &amp; UI Design Studio for SaaS, Apps, and Interactive
-              Stories. Lightweight by default.
+              Product &amp; UI Design Studio for SaaS, apps, and interactive
+              stories. Lightweight by default.
             </p>
             <p className="mt-5 font-display text-sm font-medium">
-              Visual yang <span className="text-brand">kuat</span>. Kode yang{" "}
-              <span className="text-brand">ringan</span>. Flow yang{" "}
-              <span className="text-brand">jelas</span>.
+              Strong visual. <span className="text-brand">Light code.</span>{" "}
+              Clear flow.
             </p>
           </div>
 
